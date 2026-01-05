@@ -1,0 +1,304 @@
+/*通用类*/
+* {
+	margin: 0;
+	padding: 0;
+}
+
+img {
+	border: none;
+}
+
+a {
+	cursor: pointer;
+	text-decoration: none;
+	outline: none;
+}
+
+ul {
+	list-style-type: none;
+}
+
+
+.clear {
+	font: 0px Arial;
+	line-height: 0;
+	height: 0;
+	overflow: hidden;
+	clear: both;
+}
+
+
+.main {
+	width: 1200px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.head {
+	height: 80px;
+	line-height: 80px;
+	background-color: #fd9bca;
+}
+
+.head .logo {
+	float: left;
+}
+
+.head .logo img {
+	width: 140px;
+	margin-top: 10px;
+}
+
+.head .nav {
+	float: right;
+}
+
+.head .nav ul li {
+	float: left;
+	margin: 0 30px;
+
+}
+
+.head .nav ul li a {
+	color: #fff;
+	display: block;
+}
+
+
+.box {
+	width: 100%;
+	height: 400px;
+	overflow: hidden;
+	position: relative;
+}
+
+.box-1 ul {}
+
+.box-1 ul li {
+	width: 100%;
+	height: 400px;
+	position: relative;
+	overflow: hidden;
+}
+
+.box-1 ul li img {
+	display: block;
+	width: 100%;
+	height: 400px;
+	display: block;
+	object-fit: cover;
+}
+
+.box-1 ul li h2 {
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	height: 40px;
+	width: 100%;
+	background: rgba(125, 125, 120, .4);
+	text-indent: 2em;
+	padding-right: 500px;
+	font-size: 15px;
+	line-height: 40px;
+	text-overflow: ellipsis;
+	overflow: hidden;
+	white-space: nowrap;
+	font-weight: normal;
+	color: ghostwhite
+}
+
+.box-2 {
+	position: absolute;
+	right: 10px;
+	bottom: 14px;
+}
+
+.box-2 ul li {
+	float: left;
+	width: 12px;
+	height: 12px;
+	overflow: hidden;
+	margin: 0 5px;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.5);
+	text-indent: 100px;
+	cursor: pointer;
+}
+
+.box-2 ul .on {
+	background: rgba(255, 255, 255, 0.6);
+}
+
+.box-3 span {
+	position: absolute;
+	color: rgba(0, 0, 0, 0.3);
+	background: rgba(0, 0, 0, 0.3);
+	width: 50px;
+	height: 80px;
+	top: 50%;
+	font-family: "宋体";
+	line-height: 80px;
+	font-size: 60px;
+	margin-top: -40px;
+	border-radius: 5px;
+	text-align: center;
+	cursor: pointer;
+}
+
+.box-3 .prev {
+	left: 10px;
+}
+
+.box-3 .next {
+	right: 10px;
+}
+
+.box-3 span::selection {
+	background: transparent;
+}
+
+.box-3 span:hover {
+	background: rgba(0, 0, 0, .5);
+	color: rgba(0, 0, 0, 1);
+
+}
+.kuai1{
+	margin: 30px 0;
+}
+.kuai1 .left {
+	width: 50%;
+	float: left;
+}
+
+.kuai1 .left img{
+	width: 80%;
+}
+
+.kuai1 .rii-te {
+	width: 50%;
+	float: left;
+} 
+.kuai1 .rii-te h3{
+	font-size: 30px;
+	color: #fd9bca;
+}
+
+.kuai1 .rii-te p{
+	color: #fd9bca;
+	line-height: 30px;
+	padding-top: 30px;
+}
+
+.kuai1 .rii-te a{
+	display: block;
+	width: 100px;
+	height: 40px;
+	background-color: #fd9bca;
+	border-radius: 10px;
+	margin-top: 50px;
+	text-align: center;
+	line-height: 40px;
+	color: #fff;
+}
+.kuai2{
+	margin-bottom: 50px;
+}
+.kuai2 ul {
+	margin-left: -10px;
+	margin-right: -10px;
+}
+.kuai2 ul li{
+	width: 25%;
+	float: left;
+	padding: 0 10px;
+	box-sizing: border-box;
+}
+
+.kuai2 ul li img{
+	width: 100%;
+	height: 230px;
+	display: block;
+}
+
+.foot{
+	background-color: #c6e7fa;
+	width: 100%;
+	height: 60px;
+	line-height: 60px;
+	text-align: center;
+	color: #fff;
+}
+
+.banner img{
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+}
+
+
+.kuai2-two ul li{
+	width: 33.33%;
+	margin: 20px 0;
+	
+}
+.kuai2-two ul li img{
+	height: 300px;
+	object-fit: cover;
+}
+.kuai2-two ul li  p{
+	display: block;
+	text-align: center;
+	padding-top: 15px;
+}
+.kuai4{
+	padding-bottom: 150px;
+}
+.title {
+	text-align: center;
+	font-size: 30px;
+	padding: 30px 0;
+	color: #fd9bca;
+}
+
+.kuai5{
+	width: 500px;
+	margin: 0 auto;
+	padding: 30px 20px;
+	border-radius: 20px;
+	border: 1px solid #fd9bca;
+	margin: 100px auto;
+	
+}
+
+.kuai5 label{
+	display: block;
+}
+
+.kuai5 input{
+	width: 100%;
+	height: 50px;
+	margin: 30px 0;
+	border: 1px solid #fd9bca;
+	padding-left: 20px;
+	box-sizing: border-box;
+}
+
+.kuai5 textarea{
+	width: 100%;
+	height: 230px;
+	margin: 30px 0;
+	border: 1px solid #fd9bca;
+	padding-left: 20px;
+	box-sizing: border-box;
+}
+
+.kuai5 button{
+	width: 100%;
+	height: 50px;
+	border: 1px solid #fd9bca;
+	background-color: #fd9bca;
+	border-radius: 5px;
+	margin: 30px 0;
+	font-size: 20px;
+	color: #fff;
+}
